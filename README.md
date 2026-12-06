@@ -72,7 +72,7 @@ I use **vibe coding** to accelerate development, while taking code quality, test
       <h3>🏠 RentHome AZ</h3>
       <p>A rental property discovery platform designed to make browsing listings and finding homes easier.</p>
       <p><code>Web Development</code> <code>UI/UX</code></p>
-      <p><a href="https://rent-home-az.vercel.app">Live website</a> · <a href="https://github.com/etikhacker/RentHome-AZ">Source code</a></p>
+      <p><a href="https://rent-home-az.vercel.app" target="_blank">Live website</a> · <a href="https://github.com/etikhacker/RentHome-AZ">Source code</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🌐 Personal Portfolio</h3>
